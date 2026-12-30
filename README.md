@@ -1,6 +1,6 @@
 # Kafka Consumer Example
 
-This project demonstrates a Kafka consumer based on the schema infrastructure and best practices described in the [Cloud Data Stack documentation](https://clouddatastack.com/stack/02_streaming/02_01_schema_infrastructure.html).
+This project demonstrates a Kafka consumer based on the schema infrastructure and best practices described in the [Cloud Data Stack documentation](https://clouddatastack.com/learn/stack/02_streaming/02_01_streaming_infrastructure.html).
 
 ## Prerequisites
 
